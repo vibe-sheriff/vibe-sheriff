@@ -22,39 +22,10 @@
 
 ## Инструменты
 
-**HR-системы**
-
-<p>
-<img src="tool-0-0.png" width="105" alt="1С:ЗУП">
-<img src="tool-0-1.png" width="105" alt="Huntflow">
-<img src="tool-0-2.png" width="105" alt="Bitrix24">
-<img src="tool-0-3.png" width="105" alt="HRBLADE">
-</p>
-
-**Аналитика**
-
-<p>
-<img src="tool-1-0.png" width="105" alt="Excel">
-<img src="tool-1-1.png" width="105" alt="Power BI">
-<img src="tool-1-2.png" width="105" alt="Google Sheets">
-</p>
-
-**Управление процессами**
-
-<p>
-<img src="tool-2-0.png" width="105" alt="Notion">
-<img src="tool-2-1.png" width="105" alt="Miro">
-<img src="tool-2-2.png" width="105" alt="PlanFix">
-</p>
-
-**Изучаю веб-разработку**
-
-<p>
-<img src="tool-3-0.png" width="105" alt="HTML">
-<img src="tool-3-1.png" width="105" alt="CSS">
-<img src="tool-3-2.png" width="105" alt="JavaScript">
-<img src="tool-3-3.png" width="105" alt="GitHub">
-</p>
+<img src="tools-row-0.png" width="100%" alt="HR-системы: 1С:ЗУП, Huntflow, Bitrix24, HRBLADE">
+<img src="tools-row-1.png" width="100%" alt="Аналитика: Excel, Power BI, Google Sheets">
+<img src="tools-row-2.png" width="100%" alt="Управление процессами: Notion, Miro, PlanFix">
+<img src="tools-row-3.png" width="100%" alt="Изучаю веб-разработку: HTML, CSS, JavaScript, GitHub">
 
 ## Разработки
 
