@@ -22,22 +22,48 @@
 
 ## Инструменты
 
-**В работе**
+**HR-системы**
 
-`Excel` · `Google Sheets` · `Power BI` · `1С:ЗУП` · `Bitrix24` · `Huntflow` · `Notion`
+<p>
+<img src="tool-0-0.png" width="105" alt="1С:ЗУП">
+<img src="tool-0-1.png" width="105" alt="Huntflow">
+<img src="tool-0-2.png" width="105" alt="Bitrix24">
+<img src="tool-0-3.png" width="105" alt="HRBLADE">
+</p>
 
-**Осваиваю веб-разработку**
+**Аналитика**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,github" alt="HTML, CSS, JavaScript, GitHub" height="42">
+<p>
+<img src="tool-1-0.png" width="105" alt="Excel">
+<img src="tool-1-1.png" width="105" alt="Power BI">
+<img src="tool-1-2.png" width="105" alt="Google Sheets">
+</p>
+
+**Управление процессами**
+
+<p>
+<img src="tool-2-0.png" width="105" alt="Notion">
+<img src="tool-2-1.png" width="105" alt="Miro">
+<img src="tool-2-2.png" width="105" alt="PlanFix">
+</p>
+
+**Изучаю веб-разработку**
+
+<p>
+<img src="tool-3-0.png" width="105" alt="HTML">
+<img src="tool-3-1.png" width="105" alt="CSS">
+<img src="tool-3-2.png" width="105" alt="JavaScript">
+<img src="tool-3-3.png" width="105" alt="GitHub">
+</p>
 
 ## Разработки
 
 <table><tr><td width="420">
-<a href="https://nutellabarlou.github.io/work-hour-calculator/"><img src="project-calculator.png" width="100%" alt="Калькулятор стоимости рабочего часа"></a>
+<a href="https://vibe-sheriff.github.io/work-hour-calculator/"><img src="project-calculator.png" width="100%" alt="Калькулятор стоимости рабочего часа"></a>
 <h3>Калькулятор стоимости рабочего часа</h3>
 <p>Сравнение двух предложений о работе с учетом зарплаты, расходов, дороги и переработок.</p>
 <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
-<p><a href="https://nutellabarlou.github.io/work-hour-calculator/">Открыть калькулятор ↗</a> · <a href="https://github.com/NutellaBarlou/work-hour-calculator">Исходный код</a></p>
+<p><a href="https://vibe-sheriff.github.io/work-hour-calculator/">Открыть калькулятор ↗</a> · <a href="https://github.com/vibe-sheriff/work-hour-calculator">Исходный код</a></p>
 </td></tr></table>
 
 <details>
