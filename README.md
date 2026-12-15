@@ -50,7 +50,7 @@
 [Открыть инструмент](https://vibe-sheriff.github.io/promotion-insight/) · [Исходный код](https://github.com/vibe-sheriff/promotion-insight)
 
 **HR Strategy Lab** — сравнение стратегий рекрутмента по воронке, затратам и выходам на 100 выделенных рабочих часов.  
-[Открыть инструмент](https://vibe-sheriff.github.io/hr-strategy-lab/) · [Исходный код](https://github.com/vibe-sheriff/hr-strategy-lab)
+[Репозиторий и инструкция запуска](https://github.com/vibe-sheriff/hr-strategy-lab) · Публичный сайт пока не подтверждён (404 при проверке 16.12.2026).
 
 [Реестр опубликованных разработок](PROJECTS.md)
 
