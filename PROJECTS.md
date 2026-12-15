@@ -8,7 +8,7 @@ HR Laboratory .by AK · Анна Андреевна · Vibe Police HR
 | --- | --- | --- | --- | --- |
 | HR-001 | Калькулятор стоимости рабочего часа | [Код](https://github.com/vibe-sheriff/work-hour-calculator) | [Открыть](https://vibe-sheriff.github.io/work-hour-calculator/) | Текст |
 | HR-002 | Цена повышения | [Код](https://github.com/vibe-sheriff/promotion-insight) | [Открыть](https://vibe-sheriff.github.io/promotion-insight/) | PNG, печать/PDF |
-| HR-003 | HR Strategy Lab (версия 2.0 по интерфейсу) | [Код](https://github.com/vibe-sheriff/hr-strategy-lab) | [Открыть](https://vibe-sheriff.github.io/hr-strategy-lab/) | CSV, печать/PDF |
+| HR-003 | HR Strategy Lab (версия 2.0 по интерфейсу) | [Код](https://github.com/vibe-sheriff/hr-strategy-lab) | Не подтверждён: 404 при проверке; запуск через index.html | CSV, печать/PDF |
 | HR-004 | Профессиональное портфолио | [Код](https://github.com/vibe-sheriff/vibe-sheriff) | [Профиль](https://github.com/vibe-sheriff) | — |
 
 В каждом репозитории размещены README и NOTICE.md. Условия использования: [NOTICE.md](NOTICE.md). Историю исходников и изменений фиксируют коммиты соответствующих репозиториев. Реестр не является свидетельством государственной регистрации прав.
